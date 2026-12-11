@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.factsforai/facts-for-ai",
+  "title": "FactsForAI - agent readiness for local businesses",
+  "description": "Check if AI agents can read a local business site; generate LocalBusiness JSON-LD.",
+  "version": "1.0.0",
+  "websiteUrl": "https://factsforai.com/developers",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://factsforai.com/mcp" }
+  ]
+}
