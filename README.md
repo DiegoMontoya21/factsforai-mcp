@@ -2,6 +2,8 @@
 
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.factsforai%2Ffacts--for--ai-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=factsforai)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-diegomontoya21-factsforai-mcp-7dbbbdf2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-diegomontoya21-factsforai-mcp-7dbbbdf2)
+
 A free, hosted, remote [Model Context Protocol](https://modelcontextprotocol.io) server that tells you whether a **local business website is ready for AI assistants and agents** (ChatGPT, Claude, Gemini, Perplexity, agentic browsers), and generates the fixes.
 
 - **Endpoint:** `https://factsforai.com/mcp` (streamable HTTP, stateless, no API key)
